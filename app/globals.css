@@ -333,9 +333,15 @@ h1, h2, h3, h4, h5, h6 {
   font-size: 12px;
   letter-spacing: 0.04em;
   color: var(--ink-light);
-  cursor: none;
+  cursor: pointer;
   position: relative;
   transition: color 0.4s var(--ease);
+}
+
+@media (min-width: 769px) {
+  .proj-filter {
+    cursor: none;
+  }
 }
 
 .proj-filter::after {
@@ -1249,8 +1255,14 @@ a:hover > .contact-arrow {
   text-transform: uppercase;
   letter-spacing: 0.2em;
   color: var(--ink-light);
-  cursor: none;
+  cursor: pointer;
   transition: color 0.4s var(--ease);
+}
+
+@media (min-width: 769px) {
+  .contact-copy-btn {
+    cursor: none;
+  }
 }
 
 .contact-copy-btn:hover {
