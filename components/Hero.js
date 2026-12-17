@@ -39,7 +39,7 @@ export default function Hero() {
           <p className="rise hero-bio" style={{ "--d": 5 }}>
             I&apos;m a software development student who ships real things: iPhone
             and iPad apps on the App Store, plus AI tools like chatbots, RAG
-            pipelines, and autonomous agents. From a pixel-pet focus timer to a
+            pipelines, and a web research tool. From a pixel-pet focus timer to a
             talking BMO, I build with a bias toward what actually works.
             Bilingual EN/ES, based in California.
           </p>

@@ -77,7 +77,7 @@ const allProjects = [
     status: "live",
     year: "2025",
     description:
-      "Autonomous agent that researches any topic and writes structured reports with sources, using LangChain tool use, Tavily web search, and Claude.",
+      "Researches any topic and writes a structured report with real sources. It runs several Tavily web searches from different angles, then Claude turns the results into a report.",
     stack: ["Python", "FastAPI", "LangChain", "Claude API", "Tavily", "Next.js"],
     link: "https://research-agent-ui-pi.vercel.app",
     github: "https://github.com/fernandojosecc/research-agent-api",
